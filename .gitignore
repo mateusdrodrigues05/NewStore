@@ -1,0 +1,23 @@
+# Composer dependencies
+/vendor/
+
+# Environment files
+.env
+
+# Logs
+*.log
+
+# OS files (Mac)
+.DS_Store
+
+# IDE files
+.vscode/
+.idea/
+
+# Cache
+cache/
+tmp/
+
+# Uploads (se aplicável)
+uploads/
+storage/
